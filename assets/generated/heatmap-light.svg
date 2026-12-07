@@ -373,8 +373,9 @@
   <rect x="942" y="112" width="14" height="14" rx="3" class="row" style="fill:#f0832a;animation-delay:0.61s"><title>5 on 2026-12-02</title></rect>
   <rect x="942" y="130" width="14" height="14" rx="3" class="row" style="fill:#d6457a;animation-delay:0.61s"><title>3 on 2026-12-03</title></rect>
   <rect x="942" y="148" width="14" height="14" rx="3" class="row" style="fill:#7a4fd0;animation-delay:0.61s"><title>1 on 2026-12-04</title></rect>
-  <rect x="942" y="166" width="14" height="14" rx="3" class="row" style="fill:#f0832a;animation-delay:0.61s"><title>7 on 2026-12-05</title></rect>
-  <rect x="960" y="58" width="14" height="14" rx="3" class="row" style="fill:#ebedf0;animation-delay:0.62s"><title>0 on 2026-12-06</title></rect>
+  <rect x="942" y="166" width="14" height="14" rx="3" class="row" style="fill:#f0832a;animation-delay:0.61s"><title>10 on 2026-12-05</title></rect>
+  <rect x="960" y="58" width="14" height="14" rx="3" class="row" style="fill:#d6457a;animation-delay:0.62s"><title>3 on 2026-12-06</title></rect>
+  <rect x="960" y="76" width="14" height="14" rx="3" class="row" style="fill:#f0832a;animation-delay:0.62s"><title>8 on 2026-12-07</title></rect>
   <text class="faint" x="24" y="50">dec</text>
   <text class="faint" x="96" y="50">jan</text>
   <text class="faint" x="168" y="50">feb</text>
@@ -388,7 +389,7 @@
   <text class="faint" x="798" y="50">oct</text>
   <text class="faint" x="870" y="50">nov</text>
   <text class="faint" x="960" y="50">dec</text>
-  <text x="24" y="208"><tspan class="ink">283</tspan> contributions in the last year</text>
+  <text x="24" y="208"><tspan class="ink">297</tspan> contributions in the last year</text>
   <text class="faint" x="836" y="208" text-anchor="end">less</text>
   <rect x="844" y="197" width="14" height="14" rx="3" style="fill:#ebedf0"/>
   <rect x="862" y="197" width="14" height="14" rx="3" style="fill:#7a4fd0"/>
